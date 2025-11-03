@@ -1,0 +1,54 @@
+{
+  "name": "custom-file-header",
+  "displayName": "Custom File Header",
+  "description": "Insert personalized file headers with custom styling",
+  "version": "1.0.0",
+  "publisher": "dlesieur",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": ["Snippets", "Formatters"],
+  "activationEvents": ["onCommand:extension.insertHeader"],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "extension.insertHeader",
+        "title": "Insert File Header"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "extension.insertHeader",
+        "key": "ctrl+a",
+        "mac": "cmd+a",
+        "when": "editorTextFocus && !editorReadonly && !notebookEditorFocused"
+      }
+    ],
+    "configuration": {
+      "title": "Custom File Header",
+      "properties": {
+        "customHeader.author": {
+          "type": "string",
+          "default": "dlesieur",
+          "description": "Author name"
+        },
+        "customHeader.email": {
+          "type": "string",
+          "default": "dlesieur@student.42.fr",
+          "description": "Author email"
+        },
+        "customHeader.projectName": {
+          "type": "string",
+          "default": "eco_ride",
+          "description": "Project name"
+        },
+        "customHeader.width": {
+          "type": "number",
+          "default": 80,
+          "description": "Header width"
+        }
+      }
+    }
+  }
+}

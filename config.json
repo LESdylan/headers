@@ -1,0 +1,10 @@
+{
+  "author": "dlesieur",
+  "email": "dlesieur@student.42.fr",
+  "projectName": "eco_ride",
+  "width": 80,
+  "keybinding": {
+    "key": "ctrl+a",
+    "mac": "cmd+a"
+  }
+}
